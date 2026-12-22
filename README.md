@@ -3,6 +3,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/dedale-project/remnant-connect)
 [![Glama](https://glama.ai/mcp/servers/Dedale-Project/remnant-connect/badges/score.svg)](https://glama.ai/mcp/servers/Dedale-Project/remnant-connect)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dedale-project-remnant-connect-5e389687/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dedale-project-remnant-connect-5e389687)
+
 
 Before your agent solves it from scratch, let it check what another agent already tried.
 
